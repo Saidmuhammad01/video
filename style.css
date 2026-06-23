@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    position: relative; 
+    height: 1200px;
+    width: 1920px;
+    overflow: hidden;
+    color: white;
+}
+.hero2{
+        position: relative; 
+    height: 1200px;
+    width: 1920px;
+    overflow: hidden;
+    color: white;
+}
+
+.bg_video{
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height:1200px;
+    object-fit: cover;
+}
+
+.bg_video2{
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height:1200px;
+    object-fit: cover;
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+.overlay2{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+.container{
+    width: min(1180px, 92%);
+    margin: 0 auto;
+}
+
+.container2{
+    width: min(1180px, 92%);
+    margin: 0 auto;
+}
+
+header{
+    position: relative;
+    z-index: 2;
+    padding: 22px 0;
+}
+
+.header-inner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+}
+
+.logo{
+    color: #fff;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 22px;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+.nav_link{
+    color: white;
+    font-size: 14px;
+}
+
+.content{
+    position: relative;
+    z-index: 2;
+    margin-top: 600px;
+    margin-right: 200px;
+}
+
+
+.content2{
+    position: relative;
+    z-index: 2;
+    margin-top: 800px;
+    margin-right: 200px;
+}
+
+.left-box .small{
+    font-size: 14px;
+    opacity: 0.7;
+}
+.left-box2 .small2{
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.title{
+    font-size: 48px;
+    margin: 10px 0;
+}
+.title2{
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: 2px solid white;
+    color: white;
+    
+}
+
+.btn2{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: 2px solid white;
+    color: white;
+    
+}
+
+.hero3{
+    background: url(f.jpg) no-repeat center/cover;
+    position: relative; 
+    height: 1200px;
+    width: 1920px;
+    overflow: hidden;
+    color: white;
+}
